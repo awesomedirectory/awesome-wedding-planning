@@ -65,6 +65,7 @@ Wedding planning is a logistics problem wearing a nice dress: a guest list that 
 * [Greenvelope](https://www.greenvelope.com) - Digital invitations with RSVP tracking, designed to look like printed stationery.
 * [Minted](https://www.minted.com) - Independent-artist marketplace for invitations, save-the-dates, and day-of signage.
 * [Paperless Post](https://www.paperlesspost.com) - Online invitations and cards with tracked delivery and RSVP.
+* [Créer Faire-Part](https://creer-faire-part.com/) - French-language online editor for printable wedding and birth announcements; free preview, paid watermark-free PDF.
 
 ## Tools for Professional Planners
 *Client management for people who do this every weekend.*
