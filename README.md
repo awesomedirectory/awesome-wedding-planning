@@ -72,6 +72,7 @@ Wedding planning is a logistics problem wearing a nice dress: a guest list that 
 * [Aisle Planner](https://www.aisleplanner.com) - Planning, design, and client collaboration suite for wedding professionals.
 * [Dubsado](https://www.dubsado.com) - Client management, contracts, and invoicing used widely by event and creative businesses.
 * [HoneyBook](https://www.honeybook.com) - Proposals, contracts, payments, and scheduling for client-based small businesses.
+* [Juno](https://planwithjuno.app/planners/white-label) - Wedding planning software for studios, with branded client portals, shared tasks, guest RSVPs, budgets, and seating charts.
 * [Planning Pod](https://www.planningpod.com) - Event management with diagramming, budgets, and vendor coordination.
 
 ---
