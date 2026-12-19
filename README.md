@@ -39,6 +39,7 @@ Wedding planning is a logistics problem wearing a nice dress: a guest list that 
 *Collecting responses without a spreadsheet of text messages.*
 
 * [Appy Couple](https://appycouple.com) - Wedding website and companion app with design-forward templates.
+* [BrewPage Wedding Guest Book](https://brewpage.app/templates/wedding-guestbook) - Free web page template where guests write a name and a wish, shown on a shared wall; guests need no account.
 * [RSVPify](https://rsvpify.com) - RSVP and event registration with meal choices, plus-one control, and guest-list segmentation.
 * [Say I Do](https://www.sayido.com) - Wedding website builder with RSVP tracking.
 * [Squarespace](https://www.squarespace.com) - General site builder frequently used for custom wedding sites where templates feel limiting.
