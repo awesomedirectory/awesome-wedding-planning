@@ -25,6 +25,7 @@ Wedding planning is a logistics problem wearing a nice dress: a guest list that 
 * [Social Tables](https://www.socialtables.com) - Cvent's event diagramming and seating product, aimed at hotels and venues.
 * [Table Planner](https://www.tableplanner.com) - Browser-based table layout and guest assignment tool.
 * [Wedding Charts](https://weddingcharts.com) - Feet-accurate floor plan canvas with eight table shapes, 27 venue objects, and CAD/DXF import at scale. Applies keep-together and keep-apart rules when arranging guests and flags violations rather than resolving them silently. Exports seating posters, tent and escort cards with cut guides, per-table caterer lists, and a QR guest-lookup page.
+*   [Plan de Tables](https://plan-de-tables.fr/) - French-language online seating chart editor: paste a guest list, couples stay together, auto-placement, drag-and-drop; free to build, paid PDF export.
 
 ## All-in-One Planning Platforms
 *Checklists, vendors, guest lists, and websites in one account.*
