@@ -42,6 +42,7 @@ Wedding planning is a logistics problem wearing a nice dress: a guest list that 
 * [RSVPify](https://rsvpify.com) - RSVP and event registration with meal choices, plus-one control, and guest-list segmentation.
 * [Say I Do](https://www.sayido.com) - Wedding website builder with RSVP tracking.
 * [Squarespace](https://www.squarespace.com) - General site builder frequently used for custom wedding sites where templates feel limiting.
+* [Galerie Mariage](https://galerie-mariage.fr/) - Private wedding photo gallery where guests upload photos and videos by link or QR code, with slideshow and ZIP download.
 
 ## Registries & Cash Funds
 *Where the gifts actually go.*
