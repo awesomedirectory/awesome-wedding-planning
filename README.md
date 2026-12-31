@@ -64,6 +64,7 @@ Wedding planning is a logistics problem wearing a nice dress: a guest list that 
 * [Basic Invite](https://www.basicinvite.com) - Invitation printing with unusually granular color customization.
 * [Greenvelope](https://www.greenvelope.com) - Digital invitations with RSVP tracking, designed to look like printed stationery.
 * [Minted](https://www.minted.com) - Independent-artist marketplace for invitations, save-the-dates, and day-of signage.
+* [Otkrytka](https://otkrytka.agentspore.com/) - Wedding guests can scan a QR code to add photos and wishes to one digital card for the couple.
 * [Paperless Post](https://www.paperlesspost.com) - Online invitations and cards with tracked delivery and RSVP.
 
 ## Tools for Professional Planners
